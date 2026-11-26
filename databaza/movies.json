@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Interstellar",
+    "year": 2014,
+    "duration": "169 min",
+    "genres": ["Sci-Fi", "Drama"],
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": "2",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "duration": "152 min",
+    "genres": ["Akčný", "Thriller", "Drama"],
+    "rating": 9.0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "duration": "166 min",
+    "genres": ["Sci-Fi", "Dobrodružný"],
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "duration": "164 min",
+    "genres": ["Sci-Fi", "Thriller"],
+    "rating": 8.0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Inception",
+    "year": 2010,
+    "duration": "148 min",
+    "genres": ["Sci-Fi", "Akčný"],
+    "rating": 8.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "duration": "181 min",
+    "genres": ["Drama", "Thriller"],
+    "rating": 8.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "duration": "120 min",
+    "genres": ["Akčný", "Dobrodružný"],
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg"
+  },
+  {
+    "id": "8",
+    "title": "The Matrix",
+    "year": 1999,
+    "duration": "136 min",
+    "genres": ["Sci-Fi", "Akčný"],
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "duration": "140 min",
+    "genres": ["Akčný", "Animovaný"],
+    "rating": 8.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Arrival",
+    "year": 2016,
+    "duration": "116 min",
+    "genres": ["Sci-Fi", "Drama"],
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg"
+  }
+]
